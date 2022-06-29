@@ -4,8 +4,6 @@ Genetic variations involving indels (insertions and deletions) in the cancer gen
 
 To this end, precisionFDA and the FDA’s National Center for Toxicological Research (NCTR) asked participants to develop, validate, and benchmark indel calling pipelines to identify indels in oncopanel sequencing datasets.
 
-### Introduction
-
 The high value of clinically actionable information obtained by oncopanel sequencing makes it a crucial tool for precision oncology. With the surge in availability of oncopanels, it is critical to ensure that they have been thoroughly tested and are properly used.
 
 FDA has initiated the Sequencing Quality Control phase II (SEQC2) project to develop standard analysis protocols and quality control metrics for fit-for-purpose use of Next Generation Sequencing (NGS) data including oncopanel sequencing to inform regulatory science research and precision medicine.
